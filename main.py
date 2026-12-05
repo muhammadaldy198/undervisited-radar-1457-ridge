@@ -15,6 +15,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 # Deterministic: no randomness, no network, stdlib only.
+# Empty-week gate: weeks with no activity contribute nothing and are skipped.
 
 
 def slope(dv, days):
